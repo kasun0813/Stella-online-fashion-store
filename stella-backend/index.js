@@ -15,6 +15,7 @@ dotenv.config();
 
 const app = express();
 
+//middlware
 app.use(cors());
 app.use(express.json());
 
