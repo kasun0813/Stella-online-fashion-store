@@ -51,7 +51,7 @@ mongoose.connect(process.env.MONGO_URI)
 
 app.use("/api/users",userRouter)
 app.use("/api/products",productRouter)
-app.use("/api/categories",categoryRouter)
+app.use("/api/categories",categoryRouter);
 app.use("/api/inventory", inventoryRouter);
 app.use("/api/collections", collectionRouter);
 app.use("/api/promotions", promotionRouter);
